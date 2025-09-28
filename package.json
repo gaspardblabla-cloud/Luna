@@ -1,0 +1,17 @@
+{
+  "name": "swiftalk-fullstack-ultimate",
+  "version": "3.1.0",
+  "description": "Swiftalk FullStack Ultimate v3.1: bugfixes (accounts, reactions, calls UI), DM filtering, Unread tab",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "sqlite3": "^5.1.7",
+    "uuid": "^9.0.1",
+    "ws": "^8.18.0"
+  }
+}
